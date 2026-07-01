@@ -1,0 +1,2 @@
+class ScreenCapture:
+    pass
